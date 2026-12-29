@@ -79,13 +79,25 @@
       <div class="orb o2"></div>
       <div class="hi">
         <div class="ht">
+          <p class="recv recv-open"><span class="recv-dot" aria-hidden="true"></span>ボイス依頼受付中</p>
           <p class="htag">— Voice &amp; Narration —</p>
           <h1 class="hn">tamaki_mochi</h1>
           <p class="hne">たまき もち</p>
           <p class="hl">
             落ち着いた響きで、日常に癒しのひとときを<br />あなたの世界に声をお届けします。<br />CM・ドキュメンタリー・絵本朗読など幅広く対応。
           </p>
-          <a href="#voice" class="hcta"><i class="fa-solid fa-microphone"></i> サンプルボイスを聴く</a>
+                    <div class="hbtns">
+            <a href="#voice" class="hcta"><i class="fa-solid fa-microphone"></i> サンプルボイスを聴く</a>
+            <a href="#pricing" class="hcta hcta-sub"><i class="fa-solid fa-yen-sign"></i> 料金を見る</a>
+            <a href="#contact" class="hcta hcta-sub"><i class="fa-solid fa-envelope"></i> 依頼する</a>
+            <a
+              href="https://voice-genseki.com/voices/997e9c34-cd58-4d56-a82d-b2362f9cbbf8"
+              class="hcta hcta-sub"
+              target="_blank"
+              rel="noopener"
+              ><i class="fa-solid fa-arrow-up-right-from-square"></i> ボイセキで依頼する</a
+            >
+          </div>
         </div>
         <div class="hv">
           <div class="hrng"></div>
@@ -240,109 +252,130 @@
           <h2 class="st">料金表</h2>
         </div>
 
-        <!-- ナレーション -->
+        <!-- 受付状況と料金の前提 -->
+        <div class="price-status reveal">
+          <!-- 受付を休止するときは、下の recv-open を recv-closed に変え、文言を「現在は受付を休止しています」に変えてください -->
+          <p class="recv recv-open"><span class="recv-dot" aria-hidden="true"></span>ボイス依頼受付中</p>
+          <p class="price-status-note">表示価格は、お支払いいただく総額です（税込）。</p>
+        </div>
+
+        <!-- ナレーション・朗読・メッセージ -->
         <div class="ptab reveal">
           <div class="ptab-head">
             <i class="fa-solid fa-microphone ptab-icon"></i>
             <div>
-              <p class="ptab-en">Narration</p>
-              <h3 class="ptab-ja">ナレーション</h3>
-              <p class="ptab-sub">宅録・税別</p>
-            </div>
-          </div>
-          <div class="ptab-body">
-            <div class="ptab-col">
-              <p class="ptab-section-label">
-                <i class="fa-solid fa-star"></i> 基本プラン <span class="ptab-note-inline">修正1回込み</span>
-              </p>
-              <div class="ptab-rows">
-                <div class="ptab-row plan-row">
-                  <span class="ptab-item">〜500文字（1〜2分程度）</span>
-                  <span class="ptab-price">¥3,000〜</span>
-                </div>
-                <div class="ptab-row plan-row">
-                  <span class="ptab-item">〜1,000文字（2〜4分程度）</span>
-                  <span class="ptab-price">¥6,000〜</span>
-                </div>
-              </div>
-            </div>
-            <div class="ptab-col">
-              <p class="ptab-section-label"><i class="fa-solid fa-plus"></i> オプション（例）</p>
-              <div class="ptab-rows">
-                <div class="ptab-row">
-                  <span class="ptab-item">追加500文字</span>
-                  <span class="ptab-price ptab-add">+¥2,000</span>
-                </div>
-                <div class="ptab-row">
-                  <span class="ptab-item">即日・翌日納品</span>
-                  <span class="ptab-price ptab-add">+¥3,000</span>
-                </div>
-                <div class="ptab-row">
-                  <span class="ptab-item">商用利用権（二次利用）</span>
-                  <span class="ptab-price ptab-add">+30%〜50%</span>
-                </div>
-                <div class="ptab-row">
-                  <span class="ptab-item">修正追加1回</span>
-                  <span class="ptab-price ptab-add">+¥2,000</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- キャラクターボイス -->
-        <div class="ptab reveal">
-          <div class="ptab-head ptab-head-chara">
-            <i class="fa-solid fa-user-pen ptab-icon"></i>
-            <div>
-              <p class="ptab-en">Character Voice</p>
-              <h3 class="ptab-ja">キャラクターボイス</h3>
-              <p class="ptab-sub">宅録・税別</p>
+              <p class="ptab-en">Narration &amp; Reading</p>
+              <h3 class="ptab-ja">ナレーション・朗読</h3>
+              <p class="ptab-sub">宅録・お支払い総額</p>
             </div>
           </div>
           <div class="ptab-body">
             <div class="ptab-col">
               <p class="ptab-section-label">
                 <i class="fa-solid fa-star"></i> 基本プラン
-                <span class="ptab-note-inline">修正2回まで・ノイズ処理込み</span>
+                <span class="ptab-note-inline">ノイズ処理・読み間違いの修正1回込み</span>
               </p>
               <div class="ptab-rows">
                 <div class="ptab-row plan-row">
-                  <span class="ptab-item">短めセリフ（〜300文字 / 10〜20フレーズ）</span>
-                  <span class="ptab-price">¥4,000〜</span>
+                  <span class="ptab-item">短いメッセージ（〜100文字）<br />誕生日・告知など</span>
+                  <span class="ptab-price">¥1,200</span>
                 </div>
                 <div class="ptab-row plan-row">
-                  <span class="ptab-item">中規模セリフ（〜700文字 / 30〜50フレーズ）</span>
-                  <span class="ptab-price">¥8,000〜</span>
+                  <span class="ptab-item">ナレーション・朗読（〜500文字）</span>
+                  <span class="ptab-price">¥1,500</span>
                 </div>
                 <div class="ptab-row plan-row">
-                  <span class="ptab-item">複数シーン・複数キャラ対応（〜1,500文字）</span>
-                  <span class="ptab-price">¥18,000〜</span>
+                  <span class="ptab-item">ナレーション・朗読（〜1,000文字）</span>
+                  <span class="ptab-price">¥2,200</span>
                 </div>
               </div>
             </div>
             <div class="ptab-col">
-              <p class="ptab-section-label"><i class="fa-solid fa-plus"></i> オプション（例）</p>
+              <p class="ptab-section-label"><i class="fa-solid fa-check"></i> 料金に含まれるもの</p>
               <div class="ptab-rows">
                 <div class="ptab-row">
-                  <span class="ptab-item">感情表現が複雑な演技（泣き・叫びなど）</span>
-                  <span class="ptab-price ptab-add">+¥3,000〜</span>
+                  <span class="ptab-item">ノイズ処理・音量調整</span>
+                  <span class="ptab-price ptab-add">込み</span>
                 </div>
                 <div class="ptab-row">
-                  <span class="ptab-item">複数キャラ同時収録（2キャラ以上）</span>
-                  <span class="ptab-price ptab-add">+30%〜</span>
+                  <span class="ptab-item">読み間違いの修正1回</span>
+                  <span class="ptab-price ptab-add">込み</span>
                 </div>
                 <div class="ptab-row">
-                  <span class="ptab-item">即日・翌日納品</span>
-                  <span class="ptab-price ptab-add">+¥5,000</span>
+                  <span class="ptab-item">納品形式</span>
+                  <span class="ptab-price ptab-add">wav / mp3 / flac</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- シチュエーションボイス・キャラクターボイス -->
+        <div class="ptab reveal">
+          <div class="ptab-head ptab-head-chara">
+            <i class="fa-solid fa-user-pen ptab-icon"></i>
+            <div>
+              <p class="ptab-en">Situation &amp; Character Voice</p>
+              <h3 class="ptab-ja">シチュボ・キャラクター</h3>
+              <p class="ptab-sub">宅録・お支払い総額</p>
+            </div>
+          </div>
+          <div class="ptab-body">
+            <div class="ptab-col">
+              <p class="ptab-section-label">
+                <i class="fa-solid fa-star"></i> 基本プラン
+                <span class="ptab-note-inline">1キャラクター・ノイズ処理・読み間違いの修正1回込み</span>
+              </p>
+              <div class="ptab-rows">
+                <div class="ptab-row plan-row">
+                  <span class="ptab-item">シチュボ・キャラクター（〜300文字）</span>
+                  <span class="ptab-price">¥1,800</span>
+                </div>
+                <div class="ptab-row plan-row">
+                  <span class="ptab-item">シチュボ・キャラクター（〜700文字）</span>
+                  <span class="ptab-price">¥2,800</span>
+                </div>
+                <div class="ptab-row plan-row">
+                  <span class="ptab-item">シチュボ・キャラクター（〜1,500文字）</span>
+                  <span class="ptab-price">¥4,800</span>
+                </div>
+                <div class="ptab-row plan-row">
+                  <span class="ptab-item">ゲーム・VRChat用の短い台詞<br />10本まで（合計300文字まで）・台詞ごとのファイルで納品</span>
+                  <span class="ptab-price">¥2,300</span>
+                </div>
+              </div>
+            </div>
+            <div class="ptab-col">
+              <p class="ptab-section-label"><i class="fa-solid fa-gift"></i> 初回モニター</p>
+              <div class="ptab-rows">
+                <div class="ptab-row plan-row">
+                  <span class="ptab-item">シチュボ・キャラクター（〜300文字）<br />先着3件</span>
+                  <span class="ptab-price">¥1,200</span>
+                </div>
+              </div>
+              <p class="ptab-section-label" style="margin-top: 22px">
+                <i class="fa-solid fa-plus"></i> オプション
+              </p>
+              <div class="ptab-rows">
+                <div class="ptab-row">
+                  <span class="ptab-item">キャラクター追加（1キャラクターごと）</span>
+                  <span class="ptab-price ptab-add">+¥500</span>
                 </div>
                 <div class="ptab-row">
-                  <span class="ptab-item">商用利用権（ゲーム公開・二次利用）</span>
-                  <span class="ptab-price ptab-add">+30%〜50%</span>
+                  <span class="ptab-item">追加修正（原稿の変更など・1回）</span>
+                  <span class="ptab-price ptab-add">+¥500</span>
                 </div>
                 <div class="ptab-row">
-                  <span class="ptab-item">スタジオ収録希望の場合</span>
-                  <span class="ptab-price ptab-add">+実費</span>
+                  <span class="ptab-item">泣き・叫びなど（要相談）</span>
+                  <span class="ptab-price ptab-add">+¥1,000</span>
+                </div>
+                <div class="ptab-row">
+                  <span class="ptab-item">同人作品などでの販売</span>
+                  <span class="ptab-price ptab-add">+50%</span>
+                </div>
+                <div class="ptab-row">
+                  <span class="ptab-item">企業広告での利用</span>
+                  <span class="ptab-price ptab-add">別見積もり</span>
                 </div>
               </div>
             </div>
@@ -351,9 +384,13 @@
 
         <!-- 注意事項 -->
         <div class="pn reveal">
+          <p>※ 表示価格は、お支払いいただく総額です（税込）。</p>
+          <p>※ ノイズ処理・音量調整と、読み間違いの修正1回が料金に含まれます。台本はお持ち込みをお願いします。</p>
+          <p>※ 納期は、台本の確定とご入金の確認から14日です。</p>
+          <p>※ 受付は月2件まで、同時にお受けするのは1件までです。枠が埋まった場合は、受付を休止します。</p>
+          <p>※ 個人での鑑賞、非商用の動画・VRChatでの利用は、基本料金に含まれます。</p>
           <p>※ 全年齢のもののみ対応可能です。</p>
-          <p>※ セリフ量・感情の指示・使用用途によって調整可能です。ご相談ください。</p>
-          <p>※ こちらは目安です。詳細はお問い合わせください。詳細をお聞きした上で、正式なお見積もりをお出しします。</p>
+          <p>※ 1,000文字・1,500文字を超える場合や、上記以外のご希望はご相談ください。</p>
         </div>
       </div>
     </section>
